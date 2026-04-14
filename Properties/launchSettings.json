@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "G-NET-26-Linq-01": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
